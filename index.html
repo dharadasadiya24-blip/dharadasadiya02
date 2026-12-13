@@ -1,73 +1,295 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>ROYAL SCENTS | The World of Perfumes</title>
+
+    <meta name="description"
+        content="Discover luxury perfumes for men, women and everyone at Royal Scents.">
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<header>
-    <div class="logo">ROYAL <span>SCENTS</span></div>
+    <!-- HEADER -->
+    <header class="site-header">
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="men.html">Men</a>
-        <a href="women.html">Women</a>
-        <a href="unisex.html">Unisex</a>
-    </nav>
-</header>
+        <a class="logo" href="index.html">
+            ROYAL <span>SCENTS</span>
+            <small>THE WORLD OF PERFUMES</small>
+        </a>
 
-<section class="hero">
-    <div class="hero-content">
-        <h1>Discover Your Signature Fragrance</h1>
-        <p>Luxury Perfumes for Men, Women & Everyone</p>
-        <a href="men.html" class="btn">Explore Collection</a>
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="men.html">Men</a>
+            <a href="women.html">Women</a>
+            <a href="unisex.html">Unisex</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <button class="cart-button" onclick="openCart()">
+            Bag <b id="cart-count">0</b>
+        </button>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-copy">
+
+                <p class="eyebrow">
+                    A FRAGRANCE FOR EVERY STORY
+                </p>
+
+                <h1>
+                    Leave a little
+                    <br>
+                    <em>luxury</em> wherever you go.
+                </h1>
+
+                <p class="hero-text">
+                    Explore an expressive world of scent — from
+                    confident woods to delicate florals and
+                    modern fresh notes.
+                </p>
+
+                <a class="button" href="#collections">
+                    DISCOVER COLLECTIONS
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTRODUCTION -->
+        <section class="intro section">
+
+            <p class="eyebrow">
+                THE ART OF FRAGRANCE
+            </p>
+
+            <h2>
+                Find Your Signature Scent
+            </h2>
+
+            <p>
+                Thoughtfully curated fragrance inspirations
+                for every mood, moment and personality.
+            </p>
+
+        </section>
+
+
+        <!-- COLLECTIONS -->
+        <section id="collections" class="section">
+
+            <div class="section-title">
+
+                <p class="eyebrow">
+                    EXPLORE BY COLLECTION
+                </p>
+
+                <h2>
+                    Our Collections
+                </h2>
+
+            </div>
+
+
+            <div class="collection-grid">
+
+                <!-- MEN -->
+                <a class="collection men-card" href="men.html">
+
+                    <span>01 / FOR HIM</span>
+
+                    <h3>
+                        Men's Collection
+                    </h3>
+
+                    <p>
+                        Bold. Refined. Unforgettable.
+                    </p>
+
+                    <b>
+                        EXPLORE →
+                    </b>
+
+                </a>
+
+
+                <!-- WOMEN -->
+                <a class="collection women-card" href="women.html">
+
+                    <span>02 / FOR HER</span>
+
+                    <h3>
+                        Women's Collection
+                    </h3>
+
+                    <p>
+                        Elegant notes with a lasting impression.
+                    </p>
+
+                    <b>
+                        EXPLORE →
+                    </b>
+
+                </a>
+
+
+                <!-- UNISEX -->
+                <a class="collection unisex-card" href="unisex.html">
+
+                    <span>03 / FOR EVERYONE</span>
+
+                    <h3>
+                        Unisex Collection
+                    </h3>
+
+                    <p>
+                        Distinctive scents beyond boundaries.
+                    </p>
+
+                    <b>
+                        EXPLORE →
+                    </b>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- FRAGRANCE KNOWLEDGE -->
+        <section class="feature section">
+
+            <div>
+
+                <p class="eyebrow">
+                    KNOW YOUR FRAGRANCE
+                </p>
+
+                <h2>
+                    Every Scent Has a Story.
+                </h2>
+
+                <p>
+                    <b>Top Notes:</b>
+                    These are the first scents you notice
+                    after applying perfume.
+                </p>
+
+                <p>
+                    <b>Heart Notes:</b>
+                    These create the main character
+                    of the fragrance.
+                </p>
+
+                <p>
+                    <b>Base Notes:</b>
+                    These provide depth and form
+                    the lasting foundation of a perfume.
+                </p>
+
+                <a class="text-link" href="men.html">
+                    EXPLORE THE SCENTS →
+                </a>
+
+            </div>
+
+            <img
+                src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=900&q=85"
+                alt="Luxury perfume bottle">
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section id="about" class="about section">
+
+            <p class="eyebrow">
+                OUR PHILOSOPHY
+            </p>
+
+            <h2>
+                Made To Be Remembered.
+            </h2>
+
+            <p>
+                Welcome to ROYAL SCENTS, a curated destination
+                for fragrance lovers.
+
+                Explore men's, women's and unisex perfume
+                collections, learn about fragrance families,
+                discover perfume notes and find your
+                signature scent.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <a class="logo" href="index.html">
+            ROYAL <span>SCENTS</span>
+        </a>
+
+        <p>
+            THE WORLD OF PERFUMES
+        </p>
+
+        <small>
+            © 2026 Royal Scents. All rights reserved.
+        </small>
+
+    </footer>
+
+
+    <!-- SHOPPING CART -->
+    <div id="cart-modal" class="modal">
+
+        <div class="modal-box">
+
+            <button class="close" onclick="closeCart()">
+                ×
+            </button>
+
+            <h2>
+                Your Shopping Bag
+            </h2>
+
+            <div id="cart-items"></div>
+
+            <p id="cart-total"></p>
+
+            <button class="button" onclick="clearCart()">
+                CLEAR BAG
+            </button>
+
+        </div>
+
     </div>
-</section>
 
-<section class="collections">
-    <h2>Our Collections</h2>
 
-    <div class="collection-container">
-
-        <div class="collection-card">
-            <h3>Men's Perfumes</h3>
-            <p>Bold, Powerful & Long Lasting</p>
-            <a href="men.html">Explore Men</a>
-        </div>
-
-        <div class="collection-card">
-            <h3>Women's Perfumes</h3>
-            <p>Elegant, Floral & Beautiful</p>
-            <a href="women.html">Explore Women</a>
-        </div>
-
-        <div class="collection-card">
-            <h3>Unisex Perfumes</h3>
-            <p>Unique Fragrances for Everyone</p>
-            <a href="unisex.html">Explore Unisex</a>
-        </div>
-
-    </div>
-</section>
-
-<section class="about">
-    <h2>About Royal Scents</h2>
-    <p>
-        Welcome to Royal Scents, your destination for luxury fragrances.
-        Explore different perfume families, ingredients, fragrance notes
-        and discover the perfect scent for every occasion.
-    </p>
-</section>
-
-<footer>
-    <h3>ROYAL SCENTS</h3>
-    <p>The World of Perfumes</p>
-    <p>© 2026 Royal Scents. All Rights Reserved.</p>
-</footer>
+    <!-- JAVASCRIPT FILES -->
+    <script src="products.js"></script>
+    <script src="script.js"></script>
 
 </body>
 </html>
+```
