@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Unisex Perfumes | ROYAL SCENTS</title>
+
+    <meta name="description" content="Explore luxury unisex perfumes at Royal Scents. Discover oud, musk, woody, fresh and amber fragrances for everyone.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement-bar">
+        FREE SHIPPING ON ORDERS ABOVE ₹1999
+    </div>
+
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="logo">
+
+            <a href="index.html">
+                ROYAL <span>SCENTS</span>
+                <small>THE WORLD OF PERFUMES</small>
+            </a>
+
+        </div>
+
+
+        <button id="menuButton" class="menu-button" aria-label="Open menu">
+            ☰
+        </button>
+
+
+        <nav id="navMenu" class="nav-menu">
+
+            <a href="index.html">HOME</a>
+            <a href="men.html">MEN</a>
+            <a href="women.html">WOMEN</a>
+            <a href="unisex.html" class="active">UNISEX</a>
+            <a href="index.html#about">ABOUT</a>
+
+        </nav>
+
+
+        <div class="header-actions">
+
+            <button id="cartButton" class="cart-button">
+                BAG <span class="cart-count">0</span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- UNISEX HERO -->
+
+    <section class="collection-hero unisex-hero">
+
+        <div class="collection-overlay"></div>
+
+        <div class="collection-content">
+
+            <span class="eyebrow">
+                BEYOND BOUNDARIES
+            </span>
+
+            <h1>
+                UNISEX <span>COLLECTION</span>
+            </h1>
+
+            <p>
+                Fragrance has no boundaries. Discover timeless scents
+                created for everyone.
+            </p>
+
+            <a href="#unisexProducts" class="gold-button">
+                EXPLORE COLLECTION
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- COLLECTION INTRO -->
+
+    <section class="collection-intro">
+
+        <span class="eyebrow">
+            ROYAL SCENTS
+        </span>
+
+        <h2>
+            One Fragrance. <span>Every Identity.</span>
+        </h2>
+
+        <p>
+            Explore balanced fragrance compositions that celebrate
+            individuality, elegance and personal expression.
+        </p>
+
+    </section>
+
+
+
+    <!-- UNISEX PRODUCTS -->
+
+    <section class="product-section" id="unisexProducts">
+
+        <div class="section-heading">
+
+            <span class="eyebrow">
+                EXCLUSIVE FRAGRANCES
+            </span>
+
+            <h2>
+                UNISEX <span>PERFUMES</span>
+            </h2>
+
+            <p>
+                Discover premium fragrances designed for everyone.
+            </p>
+
+        </div>
+
+
+
+        <!-- SEARCH AND SORT -->
+
+        <div class="product-toolbar">
+
+            <div class="search-box">
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search unisex perfumes..."
+                    aria-label="Search unisex perfumes">
+
+            </div>
+
+
+            <div class="sort-box">
+
+                <select id="sortSelect" aria-label="Sort products">
+
+                    <option value="popular">Most Popular</option>
+
+                    <option value="price-low">
+                        Price: Low to High
+                    </option>
+
+                    <option value="price-high">
+                        Price: High to Low
+                    </option>
+
+                    <option value="name">
+                        Name: A to Z
+                    </option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- FILTER BUTTONS -->
+
+        <div class="filter-buttons">
+
+            <button class="active" data-filter="all">
+                ALL
+            </button>
+
+            <button data-filter="Unisex">
+                UNISEX
+            </button>
+
+        </div>
+
+
+
+        <!-- PRODUCT GRID -->
+
+        <div class="product-grid" id="productGrid"></div>
+
+    </section>
+
+
+
+    <!-- FRAGRANCE GUIDE -->
+
+    <section class="fragrance-guide">
+
+        <div class="section-heading">
+
+            <span class="eyebrow">
+                DISCOVER YOUR FRAGRANCE
+            </span>
+
+            <h2>
+                UNISEX FRAGRANCE <span>GUIDE</span>
+            </h2>
+
+            <p>
+                Explore fragrance families that can be enjoyed by everyone.
+            </p>
+
+        </div>
+
+
+
+        <div class="guide-grid">
+
+
+            <div class="guide-card">
+
+                <h3>Oud & Oriental</h3>
+
+                <p>
+                    Rich and luxurious fragrance accords featuring oud,
+                    saffron, amber and warm spices.
+                </p>
+
+            </div>
+
+
+            <div class="guide-card">
+
+                <h3>Woody</h3>
+
+                <p>
+                    Deep and elegant compositions inspired by sandalwood,
+                    cedarwood and vetiver.
+                </p>
+
+            </div>
+
+
+            <div class="guide-card">
+
+                <h3>Fresh & Citrus</h3>
+
+                <p>
+                    Refreshing fragrances featuring lemon, bergamot,
+                    grapefruit and marine accords.
+                </p>
+
+            </div>
+
+
+            <div class="guide-card">
+
+                <h3>Musk & Amber</h3>
+
+                <p>
+                    Soft, warm and balanced fragrances featuring musk,
+                    amber and vanilla accords.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+
+            <div class="footer-brand">
+
+                <h2>
+                    ROYAL <span>SCENTS</span>
+                </h2>
+
+                <p>
+                    Discover the art of luxury fragrances.
+                    Find your identity through scent.
+                </p>
+
+            </div>
+
+
+
+            <div class="footer-links">
+
+                <h3>QUICK LINKS</h3>
+
+                <a href="index.html">Home</a>
+
+                <a href="men.html">Men</a>
+
+                <a href="women.html">Women</a>
+
+                <a href="unisex.html">Unisex</a>
+
+            </div>
+
+
+
+            <div class="footer-links">
+
+                <h3>COLLECTION</h3>
+
+                <a href="#unisexProducts">Best Sellers</a>
+
+                <a href="#unisexProducts">New Arrivals</a>
+
+                <a href="#unisexProducts">Luxury Perfumes</a>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 ROYAL SCENTS. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- CART MODAL -->
+
+    <div class="modal" id="cartModal">
+
+        <div class="modal-content cart-modal">
+
+            <button id="closeCart" class="close-modal">
+                &times;
+            </button>
+
+
+            <h2>
+                YOUR <span>BAG</span>
+            </h2>
+
+
+            <div id="cartItems"></div>
+
+
+            <div class="cart-summary">
+
+                <h3>
+                    Total:
+                    <span id="cartTotal">₹0</span>
+                </h3>
+
+
+                <button id="checkoutButton" class="gold-button">
+                    PROCEED TO CHECKOUT
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="products.js"></script>
+
+    <script>
+        // Display only unisex perfumes
+        window.products = window.products.filter(
+            product => product.category === "Unisex"
+        );
+    </script>
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
